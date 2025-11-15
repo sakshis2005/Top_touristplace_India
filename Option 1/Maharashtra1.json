@@ -1,0 +1,31 @@
+[
+  { "state": "Maharashtra", "city": "Mumbai", "tourist_place": "Gateway of India" },
+  { "state": "Maharashtra", "city": "Mumbai", "tourist_place": "Marine Drive" },
+  { "state": "Maharashtra", "city": "Mumbai", "tourist_place": "Elephanta Caves" },
+  { "state": "Maharashtra", "city": "Mumbai", "tourist_place": "Juhu Beach" },
+  { "state": "Maharashtra", "city": "Mumbai", "tourist_place": "Sanjay Gandhi National Park" },
+
+  { "state": "Maharashtra", "city": "Pune", "tourist_place": "Shaniwar Wada" },
+  { "state": "Maharashtra", "city": "Pune", "tourist_place": "Aga Khan Palace" },
+  { "state": "Maharashtra", "city": "Pune", "tourist_place": "Sinhagad Fort" },
+  { "state": "Maharashtra", "city": "Pune", "tourist_place": "Dagadusheth Halwai Ganapati Temple" },
+  { "state": "Maharashtra", "city": "Pune", "tourist_place": "Osho Garden" },
+
+  { "state": "Maharashtra", "city": "Aurangabad", "tourist_place": "Ajanta Caves" },
+  { "state": "Maharashtra", "city": "Aurangabad", "tourist_place": "Ellora Caves" },
+  { "state": "Maharashtra", "city": "Aurangabad", "tourist_place": "Bibi Ka Maqbara" },
+  { "state": "Maharashtra", "city": "Aurangabad", "tourist_place": "Daulatabad Fort" },
+  { "state": "Maharashtra", "city": "Aurangabad", "tourist_place": "Panchakki" },
+
+  { "state": "Maharashtra", "city": "Nashik", "tourist_place": "Sula Vineyards" },
+  { "state": "Maharashtra", "city": "Nashik", "tourist_place": "Trimbakeshwar Temple" },
+  { "state": "Maharashtra", "city": "Nashik", "tourist_place": "Pandavleni Caves" },
+  { "state": "Maharashtra", "city": "Nashik", "tourist_place": "Ramkund" },
+  { "state": "Maharashtra", "city": "Nashik", "tourist_place": "Gangapur Dam" },
+
+  { "state": "Maharashtra", "city": "Lonavala", "tourist_place": "Tiger’s Leap" },
+  { "state": "Maharashtra", "city": "Lonavala", "tourist_place": "Bhushi Dam" },
+  { "state": "Maharashtra", "city": "Lonavala", "tourist_place": "Karla Caves" },
+  { "state": "Maharashtra", "city": "Lonavala", "tourist_place": "Rajmachi Fort" },
+  { "state": "Maharashtra", "city": "Lonavala", "tourist_place": "Della Adventure Park" }
+]

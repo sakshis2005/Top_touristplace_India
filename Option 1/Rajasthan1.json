@@ -1,0 +1,157 @@
+[
+  {
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "tourist_place": "Hawa Mahal"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "tourist_place": "Amber Fort"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "tourist_place": "City Palace"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "tourist_place": "Jantar Mantar"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "tourist_place": "Nahargarh Fort"
+  },
+
+  {
+    "state": "Rajasthan",
+    "city": "Udaipur",
+    "tourist_place": "City Palace"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Udaipur",
+    "tourist_place": "Lake Pichola"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Udaipur",
+    "tourist_place": "Jagdish Temple"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Udaipur",
+    "tourist_place": "Sajjangarh Monsoon Palace"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Udaipur",
+    "tourist_place": "Bagore Ki Haveli"
+  },
+
+  {
+    "state": "Rajasthan",
+    "city": "Jodhpur",
+    "tourist_place": "Mehrangarh Fort"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jodhpur",
+    "tourist_place": "Umaid Bhawan Palace"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jodhpur",
+    "tourist_place": "Jaswant Thada"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jodhpur",
+    "tourist_place": "Mandore Gardens"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jodhpur",
+    "tourist_place": "Clock Tower & Sardar Market"
+  },
+
+  {
+    "state": "Rajasthan",
+    "city": "Jaisalmer",
+    "tourist_place": "Jaisalmer Fort"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jaisalmer",
+    "tourist_place": "Sam Sand Dunes"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jaisalmer",
+    "tourist_place": "Patwon Ki Haveli"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jaisalmer",
+    "tourist_place": "Gadisar Lake"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jaisalmer",
+    "tourist_place": "Kuldhara Village"
+  },
+
+  {
+    "state": "Rajasthan",
+    "city": "Pushkar",
+    "tourist_place": "Pushkar Lake"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Pushkar",
+    "tourist_place": "Brahma Temple"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Pushkar",
+    "tourist_place": "Savitri Mata Temple"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Pushkar",
+    "tourist_place": "Pushkar Desert Safari"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Pushkar",
+    "tourist_place": "Varaha Temple"
+  },
+
+  {
+    "state": "Rajasthan",
+    "city": "Mount Abu",
+    "tourist_place": "Dilwara Temples"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Mount Abu",
+    "tourist_place": "Nakki Lake"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Mount Abu",
+    "tourist_place": "Guru Shikhar"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Mount Abu",
+    "tourist_place": "Sunset Point"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Mount Abu",
+    "tourist_place": "Toad Rock"
+  }
+]

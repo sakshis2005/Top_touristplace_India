@@ -1,0 +1,55 @@
+{
+  "state": "West Bengal",
+  "cities": [
+    {
+      "city": "Kolkata",
+      "top_places": [
+        "Victoria Memorial",
+        "Howrah Bridge",
+        "Dakshineswar Temple",
+        "Kalighat Temple",
+        "Indian Museum"
+      ]
+    },
+    {
+      "city": "Darjeeling",
+      "top_places": [
+        "Tiger Hill",
+        "Darjeeling Himalayan Railway",
+        "Batasia Loop",
+        "Peace Pagoda",
+        "Himalayan Mountaineering Institute"
+      ]
+    },
+    {
+      "city": "Sundarbans",
+      "top_places": [
+        "Sundarbans National Park",
+        "Sajnekhali Watch Tower",
+        "Dobanki Canopy Walk",
+        "Sudhanyakhali Watch Tower",
+        "Burirdabri Camp"
+      ]
+    },
+    {
+      "city": "Siliguri",
+      "top_places": [
+        "Mahananda Wildlife Sanctuary",
+        "ISKCON Temple",
+        "Salugara Monastery",
+        "Hong Kong Market",
+        "Sevokeshwari Kali Temple"
+      ]
+    },
+    {
+      "city": "Digha",
+      "top_places": [
+        "Digha Beach",
+        "New Digha Beach",
+        "Marine Aquarium",
+        "Amarabati Park",
+        "Shankarpur Beach"
+      ]
+    }
+  ]
+}

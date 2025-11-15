@@ -1,0 +1,55 @@
+{
+  "state": "Odisha",
+  "cities": [
+    {
+      "city": "Bhubaneswar",
+      "top_places": [
+        "Lingaraj Temple",
+        "Nandankanan Zoological Park",
+        "Udayagiri & Khandagiri Caves",
+        "Dhauli Peace Pagoda",
+        "Rajarani Temple"
+      ]
+    },
+    {
+      "city": "Puri",
+      "top_places": [
+        "Jagannath Temple",
+        "Puri Beach",
+        "Chilika Lake (Satapada)",
+        "Gundicha Temple",
+        "Raghurajpur Heritage Village"
+      ]
+    },
+    {
+      "city": "Konark",
+      "top_places": [
+        "Konark Sun Temple",
+        "Chandrabhaga Beach",
+        "Archaeological Museum",
+        "Ramachandi Temple",
+        "Kuruma Buddhist Site"
+      ]
+    },
+    {
+      "city": "Cuttack",
+      "top_places": [
+        "Barabati Fort",
+        "Netaji Birth Place Museum",
+        "Dhabaleswar Temple",
+        "Odisha State Maritime Museum",
+        "Chandi Mandir"
+      ]
+    },
+    {
+      "city": "Sambalpur",
+      "top_places": [
+        "Hirakud Dam",
+        "Samaleswari Temple",
+        "Ghanteswari Temple",
+        "Ushakothi Wildlife Sanctuary",
+        "Debrigarh Wildlife Sanctuary"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "state": "Rajasthan",
+  "cities": [
+    {
+      "city": "Jaipur",
+      "top_places": [
+        "Hawa Mahal",
+        "Amber Fort",
+        "City Palace",
+        "Jantar Mantar",
+        "Nahargarh Fort"
+      ]
+    },
+    {
+      "city": "Udaipur",
+      "top_places": [
+        "City Palace",
+        "Lake Pichola",
+        "Jagdish Temple",
+        "Sajjangarh Monsoon Palace",
+        "Bagore Ki Haveli"
+      ]
+    },
+    {
+      "city": "Jodhpur",
+      "top_places": [
+        "Mehrangarh Fort",
+        "Umaid Bhawan Palace",
+        "Jaswant Thada",
+        "Mandore Gardens",
+        "Clock Tower & Sardar Market"
+      ]
+    },
+    {
+      "city": "Jaisalmer",
+      "top_places": [
+        "Jaisalmer Fort",
+        "Sam Sand Dunes",
+        "Patwon Ki Haveli",
+        "Gadisar Lake",
+        "Kuldhara Village"
+      ]
+    },
+    {
+      "city": "Pushkar",
+      "top_places": [
+        "Pushkar Lake",
+        "Brahma Temple",
+        "Savitri Mata Temple",
+        "Pushkar Desert Safari",
+        "Varaha Temple"
+      ]
+    },
+    {
+      "city": "Mount Abu",
+      "top_places": [
+        "Dilwara Temples",
+        "Nakki Lake",
+        "Guru Shikhar",
+        "Sunset Point",
+        "Toad Rock"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "state": "Maharashtra",
+  "cities": [
+    {
+      "city": "Mumbai",
+      "top_places": [
+        "Gateway of India",
+        "Marine Drive",
+        "Elephanta Caves",
+        "Juhu Beach",
+        "Sanjay Gandhi National Park"
+      ]
+    },
+    {
+      "city": "Pune",
+      "top_places": [
+        "Shaniwar Wada",
+        "Aga Khan Palace",
+        "Sinhagad Fort",
+        "Dagadusheth Halwai Ganapati Temple",
+        "Osho Garden"
+      ]
+    },
+    {
+      "city": "Aurangabad",
+      "top_places": [
+        "Ajanta Caves",
+        "Ellora Caves",
+        "Bibi Ka Maqbara",
+        "Daulatabad Fort",
+        "Panchakki"
+      ]
+    },
+    {
+      "city": "Nashik",
+      "top_places": [
+        "Sula Vineyards",
+        "Trimbakeshwar Temple",
+        "Pandavleni Caves",
+        "Ramkund",
+        "Gangapur Dam"
+      ]
+    },
+    {
+      "city": "Lonavala",
+      "top_places": [
+        "Tiger’s Leap",
+        "Bhushi Dam",
+        "Karla Caves",
+        "Rajmachi Fort",
+        "Della Adventure Park"
+      ]
+    }
+  ]
+}

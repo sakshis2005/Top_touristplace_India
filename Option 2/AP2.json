@@ -1,0 +1,49 @@
+{
+  "state": "Andhra Pradesh",
+  "cities": [
+    {
+      "city": "Tirupati",
+      "places": [
+        "Tirumala Venkateswara Temple",
+        "Sri Padmavathi Ammavari Temple",
+        "Silathoranam"
+      ]
+    },
+    {
+      "city": "Vishakhapatnam",
+      "places": [
+        "RK Beach",
+        "Kailasagiri",
+        "INS Kursura Submarine Museum"
+      ]
+    },
+    {
+      "city": "Vijayawada",
+      "places": [
+        "Kanaka Durga Temple",
+        "Prakasam Barrage",
+        "Bhavani Island"
+      ]
+    },
+    {
+      "city": "Araku Valley",
+      "places": [
+        "Araku Valley",
+        "Borra Caves"
+      ]
+    },
+    {
+      "city": "Amaravati",
+      "places": [
+        "Amaravati Stupa",
+        "Dhyana Buddha Statue"
+      ]
+    },
+    {
+      "city": "Srikalahasti",
+      "places": [
+        "Srikalahasteeswara Temple"
+      ]
+    }
+  ]
+}

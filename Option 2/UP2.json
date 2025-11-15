@@ -1,0 +1,63 @@
+{
+  "state": "Uttar Pradesh",
+  "cities": [
+    {
+      "city": "Agra",
+      "places": [
+        "Taj Mahal",
+        "Agra Fort",
+        "Fatehpur Sikri"
+      ]
+    },
+    {
+      "city": "Varanasi",
+      "places": [
+        "Kashi Vishwanath Temple",
+        "Dashashwamedh Ghat",
+        "Sarnath"
+      ]
+    },
+    {
+      "city": "Ayodhya",
+      "places": [
+        "Ram Mandir",
+        "Hanuman Garhi"
+      ]
+    },
+    {
+      "city": "Mathura",
+      "places": [
+        "Sri Krishna Janmabhoomi",
+        "Dwarkadhish Temple"
+      ]
+    },
+    {
+      "city": "Lucknow",
+      "places": [
+        "Bara Imambara",
+        "Rumi Darwaza",
+        "Hazratganj Market"
+      ]
+    },
+    {
+      "city": "Prayagraj",
+      "places": [
+        "Triveni Sangam",
+        "Allahabad Fort"
+      ]
+    },
+    {
+      "city": "Jhansi",
+      "places": [
+        "Jhansi Fort"
+      ]
+    },
+    {
+      "city": "Vrindavan",
+      "places": [
+        "Prem Mandir",
+        "Banke Bihari Temple"
+      ]
+    }
+  ]
+}

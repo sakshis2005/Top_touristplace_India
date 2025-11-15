@@ -1,0 +1,56 @@
+{
+  "state": "Tamil Nadu",
+  "cities": [
+    {
+      "city": "Chennai",
+      "places": [
+        "Marina Beach",
+        "Kapaleeshwarar Temple",
+        "Fort St. George"
+      ]
+    },
+    {
+      "city": "Rameswaram",
+      "places": [
+        "Ramanathaswamy Temple",
+        "Pamban Bridge",
+        "Dhanushkodi Beach"
+      ]
+    },
+    {
+      "city": "Madurai",
+      "places": [
+        "Meenakshi Amman Temple",
+        "Thirumalai Nayakkar Mahal"
+      ]
+    },
+    {
+      "city": "Ooty",
+      "places": [
+        "Ooty Lake",
+        "Botanical Gardens"
+      ]
+    },
+    {
+      "city": "Kodaikanal",
+      "places": [
+        "Kodaikanal Lake",
+        "Coaker's Walk"
+      ]
+    },
+    {
+      "city": "Mahabalipuram",
+      "places": [
+        "Shore Temple",
+        "Pancha Rathas"
+      ]
+    },
+    {
+      "city": "Kanchipuram",
+      "places": [
+        "Ekambareswarar Temple",
+        "Kailasanathar Temple"
+      ]
+    }
+  ]
+}

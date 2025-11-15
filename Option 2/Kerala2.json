@@ -1,0 +1,55 @@
+{
+  "state": "Kerala",
+  "cities": [
+    {
+      "city": "Kochi",
+      "top_places": [
+        "Fort Kochi",
+        "Marine Drive",
+        "Mattancherry Palace",
+        "Jewish Synagogue",
+        "Cherai Beach"
+      ]
+    },
+    {
+      "city": "Munnar",
+      "top_places": [
+        "Tea Gardens",
+        "Eravikulam National Park",
+        "Mattupetty Dam",
+        "Top Station",
+        "Kundala Lake"
+      ]
+    },
+    {
+      "city": "Alleppey",
+      "top_places": [
+        "Backwater Houseboats",
+        "Alleppey Beach",
+        "Krishnapuram Palace",
+        "Marari Beach",
+        "Pathiramanal Island"
+      ]
+    },
+    {
+      "city": "Thiruvananthapuram",
+      "top_places": [
+        "Padmanabhaswamy Temple",
+        "Kovalam Beach",
+        "Napier Museum",
+        "Veli Lake",
+        "Poovar Island"
+      ]
+    },
+    {
+      "city": "Wayanad",
+      "top_places": [
+        "Edakkal Caves",
+        "Banasura Sagar Dam",
+        "Soochipara Falls",
+        "Chembra Peak",
+        "Pookode Lake"
+      ]
+    }
+  ]
+}

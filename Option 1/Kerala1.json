@@ -1,0 +1,31 @@
+[
+  { "state": "Kerala", "city": "Kochi", "tourist_place": "Fort Kochi" },
+  { "state": "Kerala", "city": "Kochi", "tourist_place": "Marine Drive" },
+  { "state": "Kerala", "city": "Kochi", "tourist_place": "Mattancherry Palace" },
+  { "state": "Kerala", "city": "Kochi", "tourist_place": "Jewish Synagogue" },
+  { "state": "Kerala", "city": "Kochi", "tourist_place": "Cherai Beach" },
+
+  { "state": "Kerala", "city": "Munnar", "tourist_place": "Tea Gardens" },
+  { "state": "Kerala", "city": "Munnar", "tourist_place": "Eravikulam National Park" },
+  { "state": "Kerala", "city": "Munnar", "tourist_place": "Mattupetty Dam" },
+  { "state": "Kerala", "city": "Munnar", "tourist_place": "Top Station" },
+  { "state": "Kerala", "city": "Munnar", "tourist_place": "Kundala Lake" },
+
+  { "state": "Kerala", "city": "Alleppey", "tourist_place": "Backwater Houseboats" },
+  { "state": "Kerala", "city": "Alleppey", "tourist_place": "Alleppey Beach" },
+  { "state": "Kerala", "city": "Alleppey", "tourist_place": "Krishnapuram Palace" },
+  { "state": "Kerala", "city": "Alleppey", "tourist_place": "Marari Beach" },
+  { "state": "Kerala", "city": "Alleppey", "tourist_place": "Pathiramanal Island" },
+
+  { "state": "Kerala", "city": "Thiruvananthapuram", "tourist_place": "Padmanabhaswamy Temple" },
+  { "state": "Kerala", "city": "Thiruvananthapuram", "tourist_place": "Kovalam Beach" },
+  { "state": "Kerala", "city": "Thiruvananthapuram", "tourist_place": "Napier Museum" },
+  { "state": "Kerala", "city": "Thiruvananthapuram", "tourist_place": "Veli Lake" },
+  { "state": "Kerala", "city": "Thiruvananthapuram", "tourist_place": "Poovar Island" },
+
+  { "state": "Kerala", "city": "Wayanad", "tourist_place": "Edakkal Caves" },
+  { "state": "Kerala", "city": "Wayanad", "tourist_place": "Banasura Sagar Dam" },
+  { "state": "Kerala", "city": "Wayanad", "tourist_place": "Soochipara Falls" },
+  { "state": "Kerala", "city": "Wayanad", "tourist_place": "Chembra Peak" },
+  { "state": "Kerala", "city": "Wayanad", "tourist_place": "Pookode Lake" }
+]

@@ -1,0 +1,31 @@
+[
+  { "state": "Punjab", "city": "Amritsar", "tourist_place": "Golden Temple" },
+  { "state": "Punjab", "city": "Amritsar", "tourist_place": "Jallianwala Bagh" },
+  { "state": "Punjab", "city": "Amritsar", "tourist_place": "Wagah Border" },
+  { "state": "Punjab", "city": "Amritsar", "tourist_place": "Partition Museum" },
+  { "state": "Punjab", "city": "Amritsar", "tourist_place": "Durgiana Temple" },
+
+  { "state": "Punjab", "city": "Chandigarh", "tourist_place": "Rock Garden" },
+  { "state": "Punjab", "city": "Chandigarh", "tourist_place": "Sukhna Lake" },
+  { "state": "Punjab", "city": "Chandigarh", "tourist_place": "Rose Garden" },
+  { "state": "Punjab", "city": "Chandigarh", "tourist_place": "Elante Mall" },
+  { "state": "Punjab", "city": "Chandigarh", "tourist_place": "Capitol Complex" },
+
+  { "state": "Punjab", "city": "Ludhiana", "tourist_place": "Punjab Agricultural University Museum" },
+  { "state": "Punjab", "city": "Ludhiana", "tourist_place": "Nehru Rose Garden" },
+  { "state": "Punjab", "city": "Ludhiana", "tourist_place": "Lodhi Fort" },
+  { "state": "Punjab", "city": "Ludhiana", "tourist_place": "Rakh Bagh Park" },
+  { "state": "Punjab", "city": "Ludhiana", "tourist_place": "Hardy's World Amusement Park" },
+
+  { "state": "Punjab", "city": "Jalandhar", "tourist_place": "Devi Talab Mandir" },
+  { "state": "Punjab", "city": "Jalandhar", "tourist_place": "Wonderland Theme Park" },
+  { "state": "Punjab", "city": "Jalandhar", "tourist_place": "Pushpa Gujral Science City" },
+  { "state": "Punjab", "city": "Jalandhar", "tourist_place": "Nikku Park" },
+  { "state": "Punjab", "city": "Jalandhar", "tourist_place": "Tulsi Mandir" },
+
+  { "state": "Punjab", "city": "Patiala", "tourist_place": "Qila Mubarak" },
+  { "state": "Punjab", "city": "Patiala", "tourist_place": "Sheesh Mahal" },
+  { "state": "Punjab", "city": "Patiala", "tourist_place": "Baradari Garden" },
+  { "state": "Punjab", "city": "Patiala", "tourist_place": "Gurdwara Dukh Niwaran Sahib" },
+  { "state": "Punjab", "city": "Patiala", "tourist_place": "Motibagh Palace" }
+]

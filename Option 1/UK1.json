@@ -1,0 +1,31 @@
+[
+  { "state": "Uttarakhand", "city": "Dehradun", "tourist_place": "Robber's Cave" },
+  { "state": "Uttarakhand", "city": "Dehradun", "tourist_place": "Sahastradhara" },
+  { "state": "Uttarakhand", "city": "Dehradun", "tourist_place": "Forest Research Institute" },
+  { "state": "Uttarakhand", "city": "Dehradun", "tourist_place": "Mindrolling Monastery" },
+  { "state": "Uttarakhand", "city": "Dehradun", "tourist_place": "Tapkeshwar Temple" },
+
+  { "state": "Uttarakhand", "city": "Nainital", "tourist_place": "Naini Lake" },
+  { "state": "Uttarakhand", "city": "Nainital", "tourist_place": "Naina Devi Temple" },
+  { "state": "Uttarakhand", "city": "Nainital", "tourist_place": "Snow View Point" },
+  { "state": "Uttarakhand", "city": "Nainital", "tourist_place": "Eco Cave Gardens" },
+  { "state": "Uttarakhand", "city": "Nainital", "tourist_place": "Tiffin Top" },
+
+  { "state": "Uttarakhand", "city": "Haridwar", "tourist_place": "Har Ki Pauri" },
+  { "state": "Uttarakhand", "city": "Haridwar", "tourist_place": "Ganga Aarti" },
+  { "state": "Uttarakhand", "city": "Haridwar", "tourist_place": "Chandi Devi Temple" },
+  { "state": "Uttarakhand", "city": "Haridwar", "tourist_place": "Mansa Devi Temple" },
+  { "state": "Uttarakhand", "city": "Haridwar", "tourist_place": "Bharat Mata Mandir" },
+
+  { "state": "Uttarakhand", "city": "Rishikesh", "tourist_place": "Lakshman Jhula" },
+  { "state": "Uttarakhand", "city": "Rishikesh", "tourist_place": "Ram Jhula" },
+  { "state": "Uttarakhand", "city": "Rishikesh", "tourist_place": "Triveni Ghat" },
+  { "state": "Uttarakhand", "city": "Rishikesh", "tourist_place": "Neelkanth Mahadev Temple" },
+  { "state": "Uttarakhand", "city": "Rishikesh", "tourist_place": "Beatles Ashram" },
+
+  { "state": "Uttarakhand", "city": "Mussoorie", "tourist_place": "Kempty Falls" },
+  { "state": "Uttarakhand", "city": "Mussoorie", "tourist_place": "Gun Hill" },
+  { "state": "Uttarakhand", "city": "Mussoorie", "tourist_place": "Camel's Back Road" },
+  { "state": "Uttarakhand", "city": "Mussoorie", "tourist_place": "Lal Tibba" },
+  { "state": "Uttarakhand", "city": "Mussoorie", "tourist_place": "Company Garden" }
+]

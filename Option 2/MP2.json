@@ -1,0 +1,65 @@
+{
+  "state": "Madhya Pradesh",
+  "cities": [
+    {
+      "city": "Bhopal",
+      "top_places": [
+        "Upper Lake",
+        "Van Vihar National Park",
+        "Taj-ul-Masajid",
+        "State Museum",
+        "Bharat Bhavan"
+      ]
+    },
+    {
+      "city": "Indore",
+      "top_places": [
+        "Rajwada Palace",
+        "Lal Bagh Palace",
+        "Sarafa Bazaar",
+        "Kanch Mandir",
+        "Pipliyapala Regional Park"
+      ]
+    },
+    {
+      "city": "Gwalior",
+      "top_places": [
+        "Gwalior Fort",
+        "Jai Vilas Palace",
+        "Saatchi Cave Temples",
+        "Teli Ka Mandir",
+        "Sun Temple"
+      ]
+    },
+    {
+      "city": "Khajuraho",
+      "top_places": [
+        "Western Group of Temples",
+        "Kandariya Mahadeva Temple",
+        "Lakshmana Temple",
+        "Raneh Falls",
+        "Ken Gharial Sanctuary"
+      ]
+    },
+    {
+      "city": "Ujjain",
+      "top_places": [
+        "Mahakaleshwar Temple",
+        "Kal Bhairav Temple",
+        "Ram Ghat",
+        "Jantar Mantar",
+        "Harsiddhi Temple"
+      ]
+    },
+    {
+      "city": "Pachmarhi",
+      "top_places": [
+        "Bee Falls",
+        "Jata Shankar Caves",
+        "Pandav Caves",
+        "Dhoopgarh",
+        "Handi Khoh"
+      ]
+    }
+  ]
+}

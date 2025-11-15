@@ -1,0 +1,55 @@
+{
+  "state": "Uttarakhand",
+  "cities": [
+    {
+      "city": "Dehradun",
+      "top_places": [
+        "Robber's Cave",
+        "Sahastradhara",
+        "Forest Research Institute",
+        "Mindrolling Monastery",
+        "Tapkeshwar Temple"
+      ]
+    },
+    {
+      "city": "Nainital",
+      "top_places": [
+        "Naini Lake",
+        "Naina Devi Temple",
+        "Snow View Point",
+        "Eco Cave Gardens",
+        "Tiffin Top"
+      ]
+    },
+    {
+      "city": "Haridwar",
+      "top_places": [
+        "Har Ki Pauri",
+        "Ganga Aarti",
+        "Chandi Devi Temple",
+        "Mansa Devi Temple",
+        "Bharat Mata Mandir"
+      ]
+    },
+    {
+      "city": "Rishikesh",
+      "top_places": [
+        "Lakshman Jhula",
+        "Ram Jhula",
+        "Triveni Ghat",
+        "Neelkanth Mahadev Temple",
+        "Beatles Ashram"
+      ]
+    },
+    {
+      "city": "Mussoorie",
+      "top_places": [
+        "Kempty Falls",
+        "Gun Hill",
+        "Camel's Back Road",
+        "Lal Tibba",
+        "Company Garden"
+      ]
+    }
+  ]
+}

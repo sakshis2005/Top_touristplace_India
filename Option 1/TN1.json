@@ -1,0 +1,82 @@
+[
+  {
+    "state": "Tamil Nadu",
+    "city": "Chennai",
+    "tourist_place": "Marina Beach"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Chennai",
+    "tourist_place": "Kapaleeshwarar Temple"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Chennai",
+    "tourist_place": "Fort St. George"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Rameswaram",
+    "tourist_place": "Ramanathaswamy Temple"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Rameswaram",
+    "tourist_place": "Pamban Bridge"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Rameswaram",
+    "tourist_place": "Dhanushkodi Beach"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Madurai",
+    "tourist_place": "Meenakshi Amman Temple"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Madurai",
+    "tourist_place": "Thirumalai Nayakkar Mahal"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Ooty",
+    "tourist_place": "Ooty Lake"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Ooty",
+    "tourist_place": "Botanical Gardens"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Kodaikanal",
+    "tourist_place": "Kodaikanal Lake"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Kodaikanal",
+    "tourist_place": "Coaker's Walk"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Mahabalipuram",
+    "tourist_place": "Shore Temple"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Mahabalipuram",
+    "tourist_place": "Pancha Rathas"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "tourist_place": "Ekambareswarar Temple"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "tourist_place": "Kailasanathar Temple"
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "state": "Assam",
+  "cities": [
+    {
+      "city": "Guwahati",
+      "top_places": [
+        "Kamakhya Temple",
+        "Umananda Temple",
+        "Assam State Museum",
+        "Srimanta Sankardev Kalakshetra",
+        "Pobitora Wildlife Sanctuary"
+      ]
+    },
+    {
+      "city": "Kaziranga",
+      "top_places": [
+        "Kaziranga National Park",
+        "Kaziranga Elephant Safari",
+        "Kaziranga Jeep Safari",
+        "Hathikuli Tea Estate",
+        "Kaziranga Orchid Park"
+      ]
+    },
+    {
+      "city": "Majuli",
+      "top_places": [
+        "Kamalabari Satra",
+        "Dakhinpat Satra",
+        "Auniati Satra",
+        "Mishing Tribal Village",
+        "Majuli Mask Making Village"
+      ]
+    },
+    {
+      "city": "Sivasagar",
+      "top_places": [
+        "Rang Ghar",
+        "Talatal Ghar",
+        "Sivasagar Sivadol",
+        "Joy Sagar Tank",
+        "Gargaon Palace"
+      ]
+    },
+    {
+      "city": "Tezpur",
+      "top_places": [
+        "Agnigarh Hill",
+        "Cole Park",
+        "Bamuni Hills",
+        "Nameri National Park",
+        "Mahabhairab Temple"
+      ]
+    }
+  ]
+}

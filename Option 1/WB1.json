@@ -1,0 +1,31 @@
+[
+  { "state": "West Bengal", "city": "Kolkata", "tourist_place": "Victoria Memorial" },
+  { "state": "West Bengal", "city": "Kolkata", "tourist_place": "Howrah Bridge" },
+  { "state": "West Bengal", "city": "Kolkata", "tourist_place": "Dakshineswar Temple" },
+  { "state": "West Bengal", "city": "Kolkata", "tourist_place": "Kalighat Temple" },
+  { "state": "West Bengal", "city": "Kolkata", "tourist_place": "Indian Museum" },
+
+  { "state": "West Bengal", "city": "Darjeeling", "tourist_place": "Tiger Hill" },
+  { "state": "West Bengal", "city": "Darjeeling", "tourist_place": "Darjeeling Himalayan Railway" },
+  { "state": "West Bengal", "city": "Darjeeling", "tourist_place": "Batasia Loop" },
+  { "state": "West Bengal", "city": "Darjeeling", "tourist_place": "Peace Pagoda" },
+  { "state": "West Bengal", "city": "Darjeeling", "tourist_place": "Himalayan Mountaineering Institute" },
+
+  { "state": "West Bengal", "city": "Sundarbans", "tourist_place": "Sundarbans National Park" },
+  { "state": "West Bengal", "city": "Sundarbans", "tourist_place": "Sajnekhali Watch Tower" },
+  { "state": "West Bengal", "city": "Sundarbans", "tourist_place": "Dobanki Canopy Walk" },
+  { "state": "West Bengal", "city": "Sundarbans", "tourist_place": "Sudhanyakhali Watch Tower" },
+  { "state": "West Bengal", "city": "Sundarbans", "tourist_place": "Burirdabri Camp" },
+
+  { "state": "West Bengal", "city": "Siliguri", "tourist_place": "Mahananda Wildlife Sanctuary" },
+  { "state": "West Bengal", "city": "Siliguri", "tourist_place": "ISKCON Temple" },
+  { "state": "West Bengal", "city": "Siliguri", "tourist_place": "Salugara Monastery" },
+  { "state": "West Bengal", "city": "Siliguri", "tourist_place": "Hong Kong Market" },
+  { "state": "West Bengal", "city": "Siliguri", "tourist_place": "Sevokeshwari Kali Temple" },
+
+  { "state": "West Bengal", "city": "Digha", "tourist_place": "Digha Beach" },
+  { "state": "West Bengal", "city": "Digha", "tourist_place": "New Digha Beach" },
+  { "state": "West Bengal", "city": "Digha", "tourist_place": "Marine Aquarium" },
+  { "state": "West Bengal", "city": "Digha", "tourist_place": "Amarabati Park" },
+  { "state": "West Bengal", "city": "Digha", "tourist_place": "Shankarpur Beach" }
+]

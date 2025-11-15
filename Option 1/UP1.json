@@ -1,0 +1,92 @@
+[
+  {
+    "state": "Uttar Pradesh",
+    "city": "Agra",
+    "tourist_place": "Taj Mahal"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Agra",
+    "tourist_place": "Agra Fort"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Agra",
+    "tourist_place": "Fatehpur Sikri"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Varanasi",
+    "tourist_place": "Kashi Vishwanath Temple"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Varanasi",
+    "tourist_place": "Dashashwamedh Ghat"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Varanasi",
+    "tourist_place": "Sarnath"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Ayodhya",
+    "tourist_place": "Ram Mandir"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Ayodhya",
+    "tourist_place": "Hanuman Garhi"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Mathura",
+    "tourist_place": "Sri Krishna Janmabhoomi"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Mathura",
+    "tourist_place": "Dwarkadhish Temple"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Lucknow",
+    "tourist_place": "Bara Imambara"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Lucknow",
+    "tourist_place": "Rumi Darwaza"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Lucknow",
+    "tourist_place": "Hazratganj Market"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Prayagraj",
+    "tourist_place": "Triveni Sangam"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Prayagraj",
+    "tourist_place": "Allahabad Fort"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Jhansi",
+    "tourist_place": "Jhansi Fort"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Vrindavan",
+    "tourist_place": "Prem Mandir"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Vrindavan",
+    "tourist_place": "Banke Bihari Temple"
+  }
+]

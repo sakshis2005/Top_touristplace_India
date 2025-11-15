@@ -1,0 +1,56 @@
+{
+  "state": "Gujarat",
+  "cities": [
+    {
+      "city": "Ahmedabad",
+      "places": [
+        "Sabarmati Ashram",
+        "Kankaria Lake",
+        "Adalaj Stepwell"
+      ]
+    },
+    {
+      "city": "Kevadia",
+      "places": [
+        "Statue of Unity",
+        "Valley of Flowers",
+        "Sardar Sarovar Dam"
+      ]
+    },
+    {
+      "city": "Gir",
+      "places": [
+        "Gir National Park",
+        "Devalia Safari Park"
+      ]
+    },
+    {
+      "city": "Dwarka",
+      "places": [
+        "Dwarkadhish Temple",
+        "Beyt Dwarka"
+      ]
+    },
+    {
+      "city": "Somnath",
+      "places": [
+        "Somnath Temple",
+        "Somnath Beach"
+      ]
+    },
+    {
+      "city": "Kutch",
+      "places": [
+        "Rann of Kutch",
+        "Kalo Dungar"
+      ]
+    },
+    {
+      "city": "Vadodara",
+      "places": [
+        "Laxmi Vilas Palace",
+        "Sayaji Gardens"
+      ]
+    }
+  ]
+}

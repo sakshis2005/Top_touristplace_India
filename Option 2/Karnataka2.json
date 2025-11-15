@@ -1,0 +1,63 @@
+{
+  "state": "Karnataka",
+  "cities": [
+    {
+      "city": "Bengaluru",
+      "places": [
+        "Lalbagh Botanical Garden",
+        "Bangalore Palace",
+        "Cubbon Park"
+      ]
+    },
+    {
+      "city": "Mysuru",
+      "places": [
+        "Mysore Palace",
+        "Chamundi Hills",
+        "Brindavan Gardens"
+      ]
+    },
+    {
+      "city": "Hampi",
+      "places": [
+        "Virupaksha Temple",
+        "Vittala Temple & Stone Chariot",
+        "Hampi Bazaar"
+      ]
+    },
+    {
+      "city": "Coorg",
+      "places": [
+        "Abbey Falls",
+        "Raja's Seat",
+        "Dubare Elephant Camp"
+      ]
+    },
+    {
+      "city": "Udupi",
+      "places": [
+        "Sri Krishna Temple",
+        "Malpe Beach"
+      ]
+    },
+    {
+      "city": "Gokarna",
+      "places": [
+        "Om Beach",
+        "Mahabaleshwar Temple"
+      ]
+    },
+    {
+      "city": "Badami",
+      "places": [
+        "Badami Caves"
+      ]
+    },
+    {
+      "city": "Bandipur",
+      "places": [
+        "Bandipur National Park"
+      ]
+    }
+  ]
+}
